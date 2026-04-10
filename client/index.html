@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-commerce shoppin site</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <div class="loading-container active">
+    <div class="loading">
+      <span class="spinner"></span>
+    </div>
+  </div>
+
+  <div class="wrapper">
+    <header class="header">
+      <a href="/" class="logo">
+        <i class="fa-solid fa-store"></i> MyShop
+      </a>
+
+      <div class="search-box">
+        <input type="search" placeholder="Search products..." />
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+
+      <div class="btns">
+        <button class="orders-btn">
+          My orders
+        </button>
+        <button class="cart-btn">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span>0</span>
+        </button>
+      </div>
+    </header>
+
+
+    <div class="cart-modal" id="cart-modal">
+      <div class="cart-content">
+
+        <!-- HEADER -->
+        <div class="cart-header">
+          <h2><i class="fa-solid fa-cart-shopping"></i> Your Cart</h2>
+          <button class="close-btn">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- ITEMS -->
+        <div class="cart-items">
+          <div class="cart-item">
+            <img
+              src="https://www.dxomark.com/wp-content/uploads/medias/post-125834/Apple-iPhone-14_FINAL_featured-image-packshot-review.jpg"
+              alt="Iphone">
+
+            <div class="cart-info">
+              <h4>Iphone</h4>
+              <p>$999</p>
+
+              <div class="cart-qty">
+                <button>-</button>
+                <span>1</span>
+                <button>+</button>
+              </div>
+            </div>
+
+            <button class="remove-btn">
+              <i class="fa-solid fa-trash"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="client-info">
+          <div class="group">
+            <label for="fullname">Full name</label>
+            <div class="input-box">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" id="fullname" autocomplete="off" placeholder="Enter your full name">
+            </div>
+          </div>
+
+          <div class="group">
+            <label for="phone">Phone</label>
+            <div class="input-box">
+              <i class="fa-solid fa-phone"></i>
+              <input type="tel" id="phone" autocomplete="off" placeholder="+998901234567">
+            </div>
+          </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="cart-footer">
+          <h3>Total: $999</h3>
+          <button class="checkout-btn">Checkout</button>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="orders-modal" id="orders-modal">
+      <div class="orders-content">
+        <div class="orders-header">
+          <h2><i class="fa-solid fa-box"></i> My Orders</h2>
+          <button class="close-btn">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="orders-list">
+          <div class="order-item">
+            <h4>1. Order #12345</h4>
+            <p>Date: 2026-06-01</p>
+            <p>Total: $999</p>
+            <button class="view-btn">View Details</button>
+
+            <div class="details">
+              <div class="item-detail">
+                <span>1.</span>
+                <div class="img">
+                  <img
+                    src="https://www.dxomark.com/wp-content/uploads/medias/post-125834/Apple-iPhone-14_FINAL_featured-image-packshot-review.jpg"
+                    alt="Iphone">
+                </div>
+                <div class="info">
+                  <h5>Iphone</h5>
+                  <p>Price: $999</p>
+                  <p>Qty: 1</p>
+                </div>
+              </div>
+              <div class="item-detail">
+                <span>2.</span>
+                <div class="img">
+                  <img
+                    src="https://www.dxomark.com/wp-content/uploads/medias/post-125834/Apple-iPhone-14_FINAL_featured-image-packshot-review.jpg"
+                    alt="Iphone">
+                </div>
+                <div class="info">
+                  <h5>Iphone</h5>
+                  <p>Price: $999</p>
+                  <p>Qty: 1</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <section>
+      <h1 class="title">All products</h1>
+
+      <div class="categories">
+       <!-- js create -->
+      </div>
+
+    !<!-- -->  <div class="container">
+    
+      </div>
+
+      <div class="empty-container">
+        <h1>There is no product</h1>
+      </div>
+
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

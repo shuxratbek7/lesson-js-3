@@ -1,0 +1,86 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "iPhone 14 Pro",
+      "description": "Apple kompaniyasining kuchli smartfoni, A16 Bionic chip bilan",
+      "category": "Smartphone",
+      "price": "1200",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNBFPwNA-eXSOI0piP2CGuXaRNfeBer4_5_A&s"
+    },
+    {
+      "id": "2",
+      "title": "Samsung Galaxy S23",
+      "description": "Android flagman, yuqori sifatli kamera va AMOLED ekran",
+      "category": "Smartphone",
+      "price": "1000",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3LPVgB8-sAcCR35QlZqE2MJhCv8dyAuYK3w&s"
+    },
+    {
+      "id": "3",
+      "title": "MacBook Air M2",
+      "description": "Yengil va kuchli noutbuk, Apple M2 chip bilan",
+      "category": "Laptop",
+      "price": "1300",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQQm2TEEqxqmXa_vwYD7TVdUyYfVARkAT2C7D2JgWb4bTOA2LZuDS1ZQu8S3m7v8Rs7xN5XDGDibAKzBsHSFmD2WqY5H1ojUDGwcTBokCINHQoQNAl0i6_zbEcfYUuYRTKHlQ&usqp=CAc"
+    },
+    {
+      "id": "4",
+      "title": "Dell XPS 13",
+      "description": "Premium ultrabook, zamonaviy dizayn va yuqori unumdorlik",
+      "category": "Laptop",
+      "price": "1100",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTCvq5xVfqf_cLC2aJnnxOMfsxnBUerXbfodlWH6KHIOMHkKLCNHvqdY5XLxi-v9NlBnIevW1DmvY_1sbnK5ilo9SW0Wnvfhx7fah0URI8DYch8hjet&usqp=CAc"
+    },
+    {
+      "id": "5",
+      "title": "Sony WH-1000XM5",
+      "description": "Shovqinni yo‘q qiluvchi premium naushnik",
+      "category": "Accessories",
+      "price": "400",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQfKluaxugpLamZdF215E2X2zFduW9A-W2jhkeEI0yUq6_uiA5zmlJP5cWOmHJji6zck7IbR1sv9kgMxYcI7fVtmr8V0DigWtc7slTIN1wQfkBR-dNdk87qIf0YD6eqUrQOgIFK&usqp=CAc"
+    },
+    {
+      "id": "6",
+      "title": "Apple Watch Series 9",
+      "description": "Sog‘liqni nazorat qiluvchi aqlli soat",
+      "category": "Accessories",
+      "price": "500",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSxr64o2tBWDhLTR2Pyz5KT2gpBd2kEN5L6rbroR-7MeeqrJrL9sStTIsjU2BJIzXjJKfh934ZRGSyXPkjm39X1uBw9Z7IzFtSvAopH85b8sjJz_fQ9Qc3mEeEUB8Nu2OQ2zg&usqp=CAc"
+    },
+    {
+      "id": "7",
+      "title": "iPad Pro 12.9",
+      "description": "Kuchli planshet, dizaynerlar va developerlar uchun mos",
+      "category": "Tablet",
+      "price": "1100",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT9nEwwV39P6IRtNx4sUrLlr76wIeiq0432Gpg-Y8emEpjrP-Ke6mOo2uJxnpZH9qaWkpwMFrgEX9OVzEFCb4AVvDnT4KfLgfaPIzeeTs1uIyn3HhZo7DUg1k2iA_TWMqQc9s40ki7XUg&usqp=CAc"
+    },
+    {
+      "id": "8",
+      "title": "Samsung Galaxy Tab S8",
+      "description": "Android planshet, multimedia va ish uchun qulay",
+      "category": "Tablet",
+      "price": "900",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSNBNNThsjW6_a-zquUtimYo56h9lqF2EHHTySdkwrMymsZuDCiRFVgL5Fe60QjemGzrwhnHT5AUH4-uplcK8rRaCXf5FEZ30CekwOwi25wTZQUwN_4iTn8nzJSt1jTDs14Kge9S2FpzA&usqp=CAc"
+    },
+    {
+      "id": "9",
+      "title": "PlayStation 5",
+      "description": "Sony o‘yin konsoli, yuqori grafik va tezkor ishlash",
+      "category": "Gaming",
+      "price": "700",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQIF7NyXFKkxMaLa3_adRW9Eu0lcfkMvJ0HmGt-CURHxJG9cdaeUdf1_BWmtsLfxDjx_ge4mtoQ8JGa7jRWqZEvj2T5nmdQPyECWm-JJkasCG_Yy0H4oKa5ZNaKucHvXuEVPQ&usqp=CAc"
+    },
+    {
+      "id": "10",
+      "title": "Xbox Series X",
+      "description": "Microsoft o‘yin konsoli, kuchli performance bilan",
+      "category": "Gaming",
+      "price": "650",
+      "image": "https://images.openai.com/static-rsc-4/CAdbEEHtFp7PZ41ZTtnY-5EcB70QdjTZyvZ9ok_IQteL5jUK1pSw3GtcHT2a6UOza5k-u3WMvfCWY0NHeRSD09QS6n_6-ITWTjU7ayxJMR-Iwl9kcqGxZL0JSecHVdsuoE8ETSmDopk67oIJtFgmfYcYiJKxZym8c50gdNUKxiQ?purpose=inline"
+    }
+  ],
+  "orders": []
+} 
+
